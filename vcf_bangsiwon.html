@@ -9,8 +9,10 @@
   body {
     font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
     background: #f5f7fa;
-    display: flex; justify-content: center; align-items: center;
-    min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center;
+    min-height: 100vh; /* Fallback for older browsers */
+    min-height: 100dvh; /* Visible viewport, excluding browser chrome */
+    padding: 12px 0;
   }
   .card {
     background: #fff;
@@ -18,6 +20,8 @@
     box-shadow: 0 4px 24px rgba(0,0,0,0.10);
     max-width: 360px;
     width: 92vw;
+    margin-block: auto;
+    flex-shrink: 0;
     overflow: hidden;
   }
   .header {

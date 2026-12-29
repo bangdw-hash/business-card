@@ -7,10 +7,11 @@
 <style>
   body {
     font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
-    background: #f5f7fa; display: flex; justify-content: center; align-items: center;
-    min-height: 100vh; margin: 0; text-align: center; color: #555;
+    background: #f5f7fa; display: flex; flex-direction: column; align-items: center;
+    box-sizing: border-box; min-height: 100vh; min-height: 100dvh;
+    padding: 12px 0; margin: 0; text-align: center; color: #555;
   }
-  .msg { padding: 32px; }
+  .msg { box-sizing: border-box; width: 100%; max-width: 360px; padding: 32px; margin-block: auto; flex-shrink: 0; overflow-wrap: anywhere; }
   .msg h2 { font-size: 18px; margin-bottom: 8px; color: #1a3a6b; }
   .msg p { font-size: 14px; line-height: 1.6; }
   .btn {
